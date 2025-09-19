@@ -1,0 +1,30 @@
+ENEM EXPRESS - ARQUIVOS PARA HOSPEDAGEM
+=========================================
+
+Estes são os arquivos compilados da sua aplicação ENEM Express.
+
+COMO USAR:
+1. Faça upload de TODOS os arquivos para sua hospedagem
+2. Configure o servidor para servir o index.html como página principal
+3. Mantenha a estrutura de pastas (pasta assets/ e arquivos na raiz)
+
+ARQUIVOS INCLUÍDOS:
+- index.html (página principal)
+- assets/index-DNRWW82E.css (estilos compilados)  
+- assets/index-DWuuhGV-.js (JavaScript compilado)
+- manifest.json (manifesto da aplicação)
+
+IMPORTANTE:
+- NÃO altere os nomes dos arquivos (contêm hash para cache)
+- Mantenha a pasta assets/ junto com o index.html
+- A aplicação funcionará exatamente como no preview do Replit
+
+RECURSOS INCLUÍDOS:
+✓ Interface completa com todas as páginas
+✓ Sistema de redação com correção IA
+✓ Upload de PDFs por matéria
+✓ Biblioteca de conteúdos
+✓ Design responsivo
+✓ Todos os componentes e estilos
+
+Para suporte técnico, consulte a documentação original do projeto.

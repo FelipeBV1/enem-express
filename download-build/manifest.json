@@ -1,0 +1,16 @@
+{
+  "name": "ENEM EXPRESS",
+  "short_name": "ENEM",
+  "description": "Estudo Inteligente para o ENEM",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#0C1424",
+  "theme_color": "#0C1424",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDQ4MiA0ODEiIGZpbGw9IiNFMDI0MjQiPjxwYXRoIGQ9Ik0yNDEgMTVjLTEyNiAwLTIyOCA5Mi0yMjggMjE4czEwMiAyMTggMjI4IDIxOCAxMjgtOTIgMTI4LTIxOFMzNjcgMTUgMjQxIDE1em0wIDM4NmMtOTMgMC0xNjktNzUtMTY5LTE2OHM3Ni0xNjggMTY5LTE2OCAxNjggNzUgMTY4IDE2OC03NSAxNjgtMTY4IDE2OHoiLz48L3N2Zz4=",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
